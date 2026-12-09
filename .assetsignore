@@ -1,0 +1,7 @@
+.git
+.gitignore
+.assetsignore
+.cloudflare
+cloudflare.config.ts
+node_modules
+README.md
